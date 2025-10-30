@@ -1,0 +1,146 @@
+/* Overlay background */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Default Modal box (Desktop wide look) */
+.modal {
+  width: 600px;                /* wide on desktop */
+  max-width: 90vw;
+  background: #fff;
+  border: 2px solid #1f3ade;
+  border-radius: 10px;
+  padding: 28px 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+.heading {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: #111827;
+}
+
+/* Input row */
+.inlineRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.inlineLabel {
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+  min-width: 120px;
+}
+
+.inlineInput {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.inlineInput:focus {
+  border-color: #1f3ade;
+}
+
+/* Color swatches */
+.swatches {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.swatchActive {
+  border-color: #1f3ade;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.createBtn {
+  background: #1f3ade;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 26px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.createBtn:hover {
+  background: #1530b4;
+}
+
+/* ✅ Mobile compact modal */
+@media (max-width: 600px) {
+  .modal {
+    width: 85%;              /* smaller width */
+    padding: 16px 18px;       /* less padding */
+    border-radius: 8px;
+  }
+
+  .heading {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+
+  .inlineRow {
+    flex-direction: column;   /* stack vertically */
+    align-items: flex-start;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .inlineLabel {
+    min-width: unset;
+    font-size: 13px;
+  }
+
+  .inlineInput {
+    width: 100%;
+    padding: 6px 10px;        /* smaller input */
+    font-size: 13px;
+  }
+
+  .swatch {
+    width: 20px;              /* smaller circles */
+    height: 20px;
+  }
+
+  .actions {
+    margin-top: 12px;
+  }
+
+  .createBtn {
+    width: 100%;              /* full width */
+    padding: 10px;
+    font-size: 14px;
+  }
+}

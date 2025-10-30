@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+:root {
+  --border:#E5E7EB;
+  --bg:#F8FAFC;
+  --brand:#1E40AF;
+  --text:#0F172A;
+}
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+.app { display: flex; min-height: 100vh; }
+@media (max-width: 768px) {
+  .app { flex-direction: column; }
+}
